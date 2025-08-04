@@ -17,4 +17,9 @@ public class Publisher {
     @Id
     @Column(name = "publisher_name")
     private String publisherName;
+
+    @Override
+    public String toString() {
+        return publisherName;
+    }
 }
